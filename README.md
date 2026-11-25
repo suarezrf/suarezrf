@@ -1,11 +1,24 @@
-## Olá! Eu sou o Rafael 
+# Rafael Suarez
 
-<!--
-**suarezrf/suarezrf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Sistemas de Informação na AMF e designer, em Santa Maria (RS).
+Busco **estágio ou vaga júnior em desenvolvimento front-end**: presencial, híbrido ou remoto.
 
-Here are some ideas to get you started:
+Trabalho com design e tenho uma empresa de vendas, então conheço de perto o dia a dia de um pequeno negócio. É para esse tipo de cliente que construo meus projetos: sistemas simples que resolvem problemas reais.
 
-- 🧑‍💼 Eu estou trabalhando no Marketing do comercial
-- 📖 Eu estou estudando Python e Html
+### Tecnologias
+- **Uso:** HTML, CSS, JavaScript, Git, Python, Java
+- **Aprendendo nos projetos abaixo:** React, Next.js, TypeScript, Tailwind CSS, Supabase
 
--->
+### Projetos
+Em construção. O primeiro, um sistema de pedidos para comércio de bairro, entra aqui assim que estiver no ar.
+
+### Contato
+[eduardorafael518@gmail.com](mailto:eduardorafael518@gmail.com)
+
+---
+
+### English
+Information Systems student at AMF and designer based in Santa Maria, Brazil. Looking for a **front-end internship or junior role** (on-site, hybrid or remote). I also run a small sales business, so my projects focus on real small-business problems.
+
+**Stack:** HTML, CSS, JavaScript, Git, Python, Java · **Learning:** React, Next.js, TypeScript, Tailwind CSS, Supabase
+**Contact:** [eduardorafael518@gmail.com](mailto:eduardorafael518@gmail.com)
