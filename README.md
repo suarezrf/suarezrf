@@ -19,7 +19,7 @@ Controle financeiro feito por uma equipe de 3 pessoas. Fiz o redesign, as anima�
 <a href="https://github.com/suarezrf/Myfinance">
 <picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/myfinance-parado.webp">
-<img src="assets/myfinance.webp" width="100%" alt="MyFinance em uso: painel com saldo e gráficos, metas com anéis de progresso e lista de transações com filtro">
+<img src="assets/myfinance.webp" width="100%" alt="MyFinance em uso: saldo e gráficos do painel, busca rápida, metas com anéis de progresso e cadastro de uma nova transação">
 </picture>
 </a>
 </p>
