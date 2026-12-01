@@ -13,8 +13,7 @@
 @keyframes par{0%,0.8%{transform:none}5%{transform:rotate(120deg)}10.3%{transform:rotate(240deg)}15.8%,100%{transform:rotate(360deg)}}
 .bola{animation-name:bola}
 @keyframes bola{0%,0.8%,15.8%,100%{transform:none}7.5%,9.2%{transform:translateX(-168px)}}
-.t0{animation-name:t0}.t1{animation-name:t1}.t2{animation-name:t2}
-@keyframes t0{0%,0.8%,6.7%,100%{transform:none}2.5%,3.3%{transform:scale(0)}}
+.t1{animation-name:t1}.t2{animation-name:t2}
 @keyframes t1{0%,0.8%,10.8%,100%{transform:none}2.5%,7%{transform:scale(0)}}
 @keyframes t2{0%,0.8%,15%,100%{transform:none}2.5%,11.2%{transform:scale(0)}}
 .peca{animation-name:peca}
